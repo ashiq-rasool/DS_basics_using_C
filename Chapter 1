@@ -1,0 +1,47 @@
+# DS Basics Using C — Index
+
+A structured collection of C programming fundamentals and Data Structures.
+
+## 📚 Table of Contents
+
+### 1. Fundamentals
+- [*] Introduction to C
+- [*] Variables and Data Types
+- [*] Operators
+- [*] Input and Output
+
+### 2. Control Structures
+- [*] Decision Making
+- [*] If-Else Statements
+- [*] Switch Statements
+- [*] Loops
+
+###*3. Pointers
+- [*] Introduction to Pointers
+- [*] Pointer Arithmetic
+- [*] Pointers and Arrays
+- [*] Pointers and Functions
+
+###*4. Structures
+- [*] Introduction to Structures
+- [*] Nested Structures
+- [*] Arrays of Structures
+- [*] Unions
+
+###*5. Additional Chapters
+- [*] Chapter 1
+- [ ] Chapter 2
+- [ ] Chapter 3
+
+---
+
+## Progress Tracker
+
+| Section | Status |
+|---|---|
+| Fundamentals | In Progress |
+| Control Structures | In Progress |
+| Pointers | Pending |
+| Structures | Pending |
+
+**Rule:** Update this index whenever a new topic, chapter, program, or concept is added.
